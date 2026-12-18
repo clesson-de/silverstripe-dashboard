@@ -27,6 +27,7 @@ export function useDashboardConfig(configUrl, saveUrl, panelsUrl, dashboardKey) 
       const data = await response.json();
       setConfig(data);
     } catch (err) {
+      console.error('[Dashboard] Failed to load:', err);
       setError(err.message);
     } finally {
       setLoading(false);

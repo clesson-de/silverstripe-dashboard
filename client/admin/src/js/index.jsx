@@ -17,6 +17,14 @@ jQuery.entwine('ss', ($) => {
       const panelsUrl = el.getAttribute('data-panels-url');
       const saveUrl = el.getAttribute('data-save-url');
       const dashboardKey = el.getAttribute('data-dashboard-key');
+      const labels = {
+        managePanels: el.getAttribute('data-label-manage-panels'),
+        noPanels: el.getAttribute('data-label-no-panels'),
+        close: el.getAttribute('data-label-close'),
+        loading: el.getAttribute('data-label-loading'),
+        loadError: el.getAttribute('data-label-load-error'),
+        panelLoadError: el.getAttribute('data-label-panel-load-error'),
+      };
 
       const root = createRoot(el);
       root.render(
@@ -25,6 +33,7 @@ jQuery.entwine('ss', ($) => {
           panelsUrl,
           saveUrl,
           dashboardKey,
+          labels,
         })
       );
 

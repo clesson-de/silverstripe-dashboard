@@ -1,0 +1,53 @@
+nl:
+  Clesson\Silverstripe\Dashboard\Common:
+    ID: 'ID'
+    CREATED: 'Aangemaakt'
+    LAST_EDITED: 'Laatst bewerkt'
+  Clesson\Silverstripe\Dashboard\Admins\DashboardAdmin:
+    MENUTITLE: 'Dashboard'
+  Clesson\Silverstripe\Dashboard\Forms\DashboardField:
+    MANAGE_PANELS: 'Panelen beheren'
+    NO_PANELS: 'Geen panelen beschikbaar.'
+    LOADING: 'Laden…'
+    LOAD_ERROR: 'Het dashboard kon niet worden geladen.'
+    PANEL_LOAD_ERROR: 'De inhoud van het paneel kon niet worden geladen.'
+    CLOSE: 'Sluiten'
+    WIDTH_SINGLE: 'Enkel'
+    WIDTH_DOUBLE: 'Dubbel'
+    SETTINGS: 'Instellingen'
+    SAVE: 'Opslaan'
+  Clesson\Silverstripe\Dashboard\Panels\DashboardPanel:
+    REFRESH_INTERVAL: 'Automatisch vernieuwen (minuten)'
+  Clesson\Silverstripe\Dashboard\Models\DashboardUserConfig:
+    SINGULARNAME: 'Gebruikersconfiguratie van het dashboard'
+    PLURALNAME: 'Gebruikersconfiguraties van het dashboard'
+    DASHBOARD_KEY: 'Dashboardsleutel'
+    PANEL_CLASS: 'Paneelklasse'
+    SORT: 'Sorteervolgorde'
+    WIDTH: 'Breedte'
+    REFRESH_INTERVAL: 'Automatisch vernieuwen (seconden)'
+    VISIBLE: 'Zichtbaar'
+    SETTINGS: 'Instellingen'
+    MEMBER: 'Lid'
+  Clesson\Silverstripe\Dashboard\Controllers\DashboardController:
+    CONFIG_SAVED: 'Dashboardconfiguratie opgeslagen.'
+    NOT_LOGGED_IN: 'U moet ingelogd zijn.'
+    INVALID_REQUEST: 'Ongeldig verzoek.'
+    UNTITLED: '(Zonder titel)'
+    NO_PAGES: 'Geen pagina''s gevonden.'
+    NO_FILES: 'Geen bestanden gevonden.'
+    NO_MEMBERS: 'Geen leden gevonden.'
+    NEVER: 'Nooit'
+    LAST_LOGIN: 'Laatste login'
+    LABEL_CREATED: 'Aangemaakt'
+    PUBLISHED: 'Gepubliceerd'
+    DRAFT: 'Concept'
+  Clesson\Silverstripe\Dashboard\Panels\RecentlyEditedPagesPanel:
+    TITLE: 'Onlangs bewerkte pagina''s'
+    LIMIT: 'Aantal items'
+  Clesson\Silverstripe\Dashboard\Panels\RecentlyUploadedFilesPanel:
+    TITLE: 'Onlangs geüploade bestanden'
+    LIMIT: 'Aantal items'
+  Clesson\Silverstripe\Dashboard\Panels\RecentMembersPanel:
+    TITLE: 'Onlangs toegevoegde leden'
+    LIMIT: 'Aantal items'

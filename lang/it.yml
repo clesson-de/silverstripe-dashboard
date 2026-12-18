@@ -1,0 +1,53 @@
+it:
+  Clesson\Silverstripe\Dashboard\Common:
+    ID: 'ID'
+    CREATED: 'Creato'
+    LAST_EDITED: 'Ultima modifica'
+  Clesson\Silverstripe\Dashboard\Admins\DashboardAdmin:
+    MENUTITLE: 'Dashboard'
+  Clesson\Silverstripe\Dashboard\Forms\DashboardField:
+    MANAGE_PANELS: 'Gestisci pannelli'
+    NO_PANELS: 'Nessun pannello disponibile.'
+    LOADING: 'Caricamento…'
+    LOAD_ERROR: 'Impossibile caricare la dashboard.'
+    PANEL_LOAD_ERROR: 'Impossibile caricare il contenuto del pannello.'
+    CLOSE: 'Chiudi'
+    WIDTH_SINGLE: 'Singola'
+    WIDTH_DOUBLE: 'Doppia'
+    SETTINGS: 'Impostazioni'
+    SAVE: 'Salva'
+  Clesson\Silverstripe\Dashboard\Panels\DashboardPanel:
+    REFRESH_INTERVAL: 'Aggiornamento automatico (minuti)'
+  Clesson\Silverstripe\Dashboard\Models\DashboardUserConfig:
+    SINGULARNAME: 'Configurazione utente della dashboard'
+    PLURALNAME: 'Configurazioni utente della dashboard'
+    DASHBOARD_KEY: 'Chiave della dashboard'
+    PANEL_CLASS: 'Classe del pannello'
+    SORT: 'Ordinamento'
+    WIDTH: 'Larghezza'
+    REFRESH_INTERVAL: 'Aggiornamento automatico (secondi)'
+    VISIBLE: 'Visibile'
+    SETTINGS: 'Impostazioni'
+    MEMBER: 'Membro'
+  Clesson\Silverstripe\Dashboard\Controllers\DashboardController:
+    CONFIG_SAVED: 'Configurazione della dashboard salvata.'
+    NOT_LOGGED_IN: 'È necessario effettuare l''accesso.'
+    INVALID_REQUEST: 'Richiesta non valida.'
+    UNTITLED: '(Senza titolo)'
+    NO_PAGES: 'Nessuna pagina trovata.'
+    NO_FILES: 'Nessun file trovato.'
+    NO_MEMBERS: 'Nessun membro trovato.'
+    NEVER: 'Mai'
+    LAST_LOGIN: 'Ultimo accesso'
+    LABEL_CREATED: 'Creato'
+    PUBLISHED: 'Pubblicato'
+    DRAFT: 'Bozza'
+  Clesson\Silverstripe\Dashboard\Panels\RecentlyEditedPagesPanel:
+    TITLE: 'Pagine modificate di recente'
+    LIMIT: 'Numero di voci'
+  Clesson\Silverstripe\Dashboard\Panels\RecentlyUploadedFilesPanel:
+    TITLE: 'File caricati di recente'
+    LIMIT: 'Numero di voci'
+  Clesson\Silverstripe\Dashboard\Panels\RecentMembersPanel:
+    TITLE: 'Membri aggiunti di recente'
+    LIMIT: 'Numero di voci'

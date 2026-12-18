@@ -14,6 +14,7 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
  * @param {Function} props.onDragOver - Drag over handler
  * @param {Function} props.onDrop - Drop handler
  * @param {number} props.index - Panel index for drag and drop
+ * @param {Object} props.labels - Translated texts from DashboardField::getLabels()
  */
 export default function DashboardPanel({
   panelClass,
@@ -25,6 +26,7 @@ export default function DashboardPanel({
   onDragOver,
   onDrop,
   index,
+  labels,
 }) {
   const [content, setContent] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -45,6 +47,7 @@ export default function DashboardPanel({
       const text = await response.text();
       setContent(text);
     } catch (err) {
+      console.error('[Dashboard] Panel load error:', err);
       setError(err.message);
     } finally {
       setLoading(false);
@@ -101,11 +104,11 @@ export default function DashboardPanel({
 
   const renderContent = () => {
     if (loading) {
-      return <div className="dashboard-panel__loading">Loading…</div>;
+      return <div className="dashboard-panel__loading">{labels.loading}</div>;
     }
 
     if (error) {
-      return <div className="dashboard-panel__error">{error}</div>;
+      return <div className="dashboard-panel__error">{labels.panelLoadError}</div>;
     }
 
     return (

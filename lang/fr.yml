@@ -1,0 +1,53 @@
+fr:
+  Clesson\Silverstripe\Dashboard\Common:
+    ID: 'ID'
+    CREATED: 'Créé'
+    LAST_EDITED: 'Dernière modification'
+  Clesson\Silverstripe\Dashboard\Admins\DashboardAdmin:
+    MENUTITLE: 'Tableau de bord'
+  Clesson\Silverstripe\Dashboard\Forms\DashboardField:
+    MANAGE_PANELS: 'Gérer les panneaux'
+    NO_PANELS: 'Aucun panneau disponible.'
+    LOADING: 'Chargement…'
+    LOAD_ERROR: 'Le tableau de bord n''a pas pu être chargé.'
+    PANEL_LOAD_ERROR: 'Le contenu du panneau n''a pas pu être chargé.'
+    CLOSE: 'Fermer'
+    WIDTH_SINGLE: 'Simple'
+    WIDTH_DOUBLE: 'Double'
+    SETTINGS: 'Paramètres'
+    SAVE: 'Enregistrer'
+  Clesson\Silverstripe\Dashboard\Panels\DashboardPanel:
+    REFRESH_INTERVAL: 'Actualisation automatique (minutes)'
+  Clesson\Silverstripe\Dashboard\Models\DashboardUserConfig:
+    SINGULARNAME: 'Configuration utilisateur du tableau de bord'
+    PLURALNAME: 'Configurations utilisateur du tableau de bord'
+    DASHBOARD_KEY: 'Clé du tableau de bord'
+    PANEL_CLASS: 'Classe du panneau'
+    SORT: 'Ordre de tri'
+    WIDTH: 'Largeur'
+    REFRESH_INTERVAL: 'Actualisation automatique (secondes)'
+    VISIBLE: 'Visible'
+    SETTINGS: 'Paramètres'
+    MEMBER: 'Membre'
+  Clesson\Silverstripe\Dashboard\Controllers\DashboardController:
+    CONFIG_SAVED: 'La configuration du tableau de bord a été enregistrée.'
+    NOT_LOGGED_IN: 'Vous devez être connecté.'
+    INVALID_REQUEST: 'Requête non valide.'
+    UNTITLED: '(Sans titre)'
+    NO_PAGES: 'Aucune page trouvée.'
+    NO_FILES: 'Aucun fichier trouvé.'
+    NO_MEMBERS: 'Aucun membre trouvé.'
+    NEVER: 'Jamais'
+    LAST_LOGIN: 'Dernière connexion'
+    LABEL_CREATED: 'Créé'
+    PUBLISHED: 'Publié'
+    DRAFT: 'Brouillon'
+  Clesson\Silverstripe\Dashboard\Panels\RecentlyEditedPagesPanel:
+    TITLE: 'Pages modifiées récemment'
+    LIMIT: 'Nombre d''entrées'
+  Clesson\Silverstripe\Dashboard\Panels\RecentlyUploadedFilesPanel:
+    TITLE: 'Fichiers téléversés récemment'
+    LIMIT: 'Nombre d''entrées'
+  Clesson\Silverstripe\Dashboard\Panels\RecentMembersPanel:
+    TITLE: 'Membres ajoutés récemment'
+    LIMIT: 'Nombre d''entrées'

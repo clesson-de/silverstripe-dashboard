@@ -43,7 +43,7 @@
           self._render();
         }).catch(function (err) {
           console.error('[Dashboard] Failed to load:', err);
-          self.html('<div class="dashboard__error">Failed to load dashboard.</div>');
+          self.html('<div class="dashboard__error">' + self._escHtml(self._label('load-error', 'The dashboard could not be loaded.')) + '</div>');
         });
       },
 
@@ -162,11 +162,13 @@
       },
 
       _loadPanelContents: function () {
+        var labelError = this._escHtml(this._label('panel-load-error', 'The panel content could not be loaded.'));
         this.find('.dashboard-panel').each(function () {
           var $panel = $(this);
           var url = $panel.data('resource-url');
           if (!url) {
-            $panel.find('.js-panel-content').html('<div class="dashboard-panel__error">No resource URL</div>');
+            $panel.find('.js-panel-content').html('<div class="dashboard-panel__error">' + labelError + '</div>');
+            console.error('[Dashboard] Panel has no resource URL:', $panel.data('panel-class'));
             return;
           }
           $panel._loadContent();
@@ -311,7 +313,9 @@
         if (!url) return;
 
         var $content = $panel.find('.js-panel-content');
-        var labelLoading = $panel.closest('.dashboard-field').data('label-loading') || 'Loading…';
+        var $dashboard = $panel.closest('.dashboard-field');
+        var labelLoading = $dashboard._escHtml($dashboard._label('loading', 'Loading…'));
+        var labelError = $dashboard._escHtml($dashboard._label('panel-load-error', 'The panel content could not be loaded.'));
         $content.html('<div class="dashboard-panel__loading">' + labelLoading + '</div>');
 
         fetch(url, { credentials: 'same-origin' })
@@ -327,7 +331,7 @@
             });
           })
           .catch(function (err) {
-            $content.html('<div class="dashboard-panel__error">Failed to load panel content.</div>');
+            $content.html('<div class="dashboard-panel__error">' + labelError + '</div>');
             console.error('[Dashboard] Panel load error:', err);
           });
       }
@@ -505,6 +509,9 @@
         html += '<div class="panel-selector js-panel-selector">';
         html += '  <div class="panel-selector__dialog">';
         html += '    <h3 class="panel-selector__title">' + $dashboard._escHtml(labelManage) + '</h3>';
+        if (panels.length === 0) {
+          html += '    <p class="panel-selector__empty">' + $dashboard._escHtml($dashboard._label('no-panels', 'No panels available.')) + '</p>';
+        }
         html += '    <ul class="panel-selector__list">';
 
         for (var i = 0; i < panels.length; i++) {

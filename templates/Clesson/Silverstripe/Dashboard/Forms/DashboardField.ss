@@ -5,10 +5,13 @@
      data-panels-url="{$PanelsURL}"
      data-save-url="{$SaveURL}"
      data-label-manage-panels="{$LabelManagePanels}"
+     data-label-no-panels="{$LabelNoPanels}"
      data-label-close="{$LabelClose}"
      data-label-single="{$LabelSingle}"
      data-label-double="{$LabelDouble}"
      data-label-loading="{$LabelLoading}"
+     data-label-load-error="{$LabelLoadError}"
+     data-label-panel-load-error="{$LabelPanelLoadError}"
      data-label-settings="{$LabelSettings}"
      data-label-save="{$LabelSave}"
      style="width: 100%; min-height: 600px;">

@@ -1,0 +1,53 @@
+es:
+  Clesson\Silverstripe\Dashboard\Common:
+    ID: 'ID'
+    CREATED: 'Creado'
+    LAST_EDITED: 'Última modificación'
+  Clesson\Silverstripe\Dashboard\Admins\DashboardAdmin:
+    MENUTITLE: 'Escritorio'
+  Clesson\Silverstripe\Dashboard\Forms\DashboardField:
+    MANAGE_PANELS: 'Gestionar paneles'
+    NO_PANELS: 'No hay paneles disponibles.'
+    LOADING: 'Cargando…'
+    LOAD_ERROR: 'No se ha podido cargar el escritorio.'
+    PANEL_LOAD_ERROR: 'No se ha podido cargar el contenido del panel.'
+    CLOSE: 'Cerrar'
+    WIDTH_SINGLE: 'Sencillo'
+    WIDTH_DOUBLE: 'Doble'
+    SETTINGS: 'Configuración'
+    SAVE: 'Guardar'
+  Clesson\Silverstripe\Dashboard\Panels\DashboardPanel:
+    REFRESH_INTERVAL: 'Actualización automática (minutos)'
+  Clesson\Silverstripe\Dashboard\Models\DashboardUserConfig:
+    SINGULARNAME: 'Configuración de usuario del escritorio'
+    PLURALNAME: 'Configuraciones de usuario del escritorio'
+    DASHBOARD_KEY: 'Clave del escritorio'
+    PANEL_CLASS: 'Clase del panel'
+    SORT: 'Orden'
+    WIDTH: 'Ancho'
+    REFRESH_INTERVAL: 'Actualización automática (segundos)'
+    VISIBLE: 'Visible'
+    SETTINGS: 'Configuración'
+    MEMBER: 'Miembro'
+  Clesson\Silverstripe\Dashboard\Controllers\DashboardController:
+    CONFIG_SAVED: 'Configuración del escritorio guardada.'
+    NOT_LOGGED_IN: 'Debe iniciar sesión.'
+    INVALID_REQUEST: 'Solicitud no válida.'
+    UNTITLED: '(Sin título)'
+    NO_PAGES: 'No se han encontrado páginas.'
+    NO_FILES: 'No se han encontrado archivos.'
+    NO_MEMBERS: 'No se han encontrado miembros.'
+    NEVER: 'Nunca'
+    LAST_LOGIN: 'Último inicio de sesión'
+    LABEL_CREATED: 'Creado'
+    PUBLISHED: 'Publicado'
+    DRAFT: 'Borrador'
+  Clesson\Silverstripe\Dashboard\Panels\RecentlyEditedPagesPanel:
+    TITLE: 'Páginas modificadas recientemente'
+    LIMIT: 'Número de entradas'
+  Clesson\Silverstripe\Dashboard\Panels\RecentlyUploadedFilesPanel:
+    TITLE: 'Archivos subidos recientemente'
+    LIMIT: 'Número de entradas'
+  Clesson\Silverstripe\Dashboard\Panels\RecentMembersPanel:
+    TITLE: 'Miembros añadidos recientemente'
+    LIMIT: 'Número de entradas'

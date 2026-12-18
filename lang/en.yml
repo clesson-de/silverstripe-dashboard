@@ -1,21 +1,34 @@
 en:
+  Clesson\Silverstripe\Dashboard\Common:
+    ID: 'ID'
+    CREATED: 'Created'
+    LAST_EDITED: 'Last edited'
   Clesson\Silverstripe\Dashboard\Admins\DashboardAdmin:
     MENUTITLE: 'Dashboard'
   Clesson\Silverstripe\Dashboard\Forms\DashboardField:
     MANAGE_PANELS: 'Manage panels'
+    NO_PANELS: 'No panels available.'
     LOADING: 'Loading…'
+    LOAD_ERROR: 'The dashboard could not be loaded.'
+    PANEL_LOAD_ERROR: 'The panel content could not be loaded.'
     CLOSE: 'Close'
     WIDTH_SINGLE: 'Single'
     WIDTH_DOUBLE: 'Double'
     SETTINGS: 'Settings'
     SAVE: 'Save'
   Clesson\Silverstripe\Dashboard\Panels\DashboardPanel:
-    SINGULARNAME: 'Dashboard panel'
-    PLURALNAME: 'Dashboard panels'
     REFRESH_INTERVAL: 'Auto-refresh (minutes)'
   Clesson\Silverstripe\Dashboard\Models\DashboardUserConfig:
     SINGULARNAME: 'Dashboard user configuration'
     PLURALNAME: 'Dashboard user configurations'
+    DASHBOARD_KEY: 'Dashboard key'
+    PANEL_CLASS: 'Panel class'
+    SORT: 'Sort order'
+    WIDTH: 'Width'
+    REFRESH_INTERVAL: 'Auto-refresh (seconds)'
+    VISIBLE: 'Visible'
+    SETTINGS: 'Settings'
+    MEMBER: 'Member'
   Clesson\Silverstripe\Dashboard\Controllers\DashboardController:
     CONFIG_SAVED: 'Dashboard configuration saved.'
     NOT_LOGGED_IN: 'You must be logged in.'
@@ -38,11 +51,3 @@ en:
   Clesson\Silverstripe\Dashboard\Panels\RecentMembersPanel:
     TITLE: 'Recently added members'
     LIMIT: 'Number of entries'
-  Clesson\Silverstripe\Dashboard\Components\PanelSelector:
-    TITLE: 'Manage panels'
-    CLOSE: 'Close'
-    NO_PANELS: 'No panels available.'
-    WIDTH_SINGLE: 'Single width'
-    WIDTH_DOUBLE: 'Double width'
-    REFRESH_LABEL: 'Auto-refresh (minutes)'
-

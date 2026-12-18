@@ -7,9 +7,10 @@ import React from 'react';
  * @param {Array} props.availablePanels - All available panel definitions
  * @param {Array} props.config - Current panel configuration
  * @param {Function} props.onToggle - Callback when a panel is toggled (panelClass, visible)
+ * @param {Object} props.labels - Translated texts from DashboardField::getLabels()
  * @param {Function} props.onClose - Callback to close the modal
  */
-export default function PanelSelector({ availablePanels, config, onToggle, onClose }) {
+export default function PanelSelector({ availablePanels, config, labels, onToggle, onClose }) {
   const isVisible = (panelClass) => {
     const entry = config.find((c) => c.panelClass === panelClass);
     return entry ? entry.visible : false;
@@ -18,9 +19,9 @@ export default function PanelSelector({ availablePanels, config, onToggle, onClo
   return (
     <div className="panel-selector" onClick={onClose}>
       <div className="panel-selector__dialog" onClick={(e) => e.stopPropagation()}>
-        <h3 className="panel-selector__title">Manage panels</h3>
+        <h3 className="panel-selector__title">{labels.managePanels}</h3>
         {availablePanels.length === 0 ? (
-          <p className="panel-selector__empty">No panels available.</p>
+          <p className="panel-selector__empty">{labels.noPanels}</p>
         ) : (
           <ul className="panel-selector__list">
             {availablePanels.map((panel) => (
@@ -43,7 +44,7 @@ export default function PanelSelector({ availablePanels, config, onToggle, onClo
             className="panel-selector__close-btn"
             onClick={onClose}
           >
-            Close
+            {labels.close}
           </button>
         </div>
       </div>

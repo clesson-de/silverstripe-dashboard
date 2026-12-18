@@ -190,21 +190,37 @@ class DashboardField extends FormField
     {
         $this->addDashboardAssets();
 
-        $properties = array_merge($properties, [
+        $properties = array_merge($properties, $this->getLabels(), [
             'DashboardKey' => $this->dashboardKey,
             'ConfigURL' => $this->getConfigURL(),
             'PanelsURL' => $this->getPanelsURL(),
             'SaveURL' => $this->getSaveURL(),
+        ]);
+
+        return parent::Field($properties)->getValue();
+    }
+
+    /**
+     * Returns the translated texts of the frontend.
+     *
+     * The template writes them to data-label-* attributes, from which the script reads them.
+     *
+     * @return array<string, string>
+     */
+    private function getLabels(): array
+    {
+        return [
             'LabelManagePanels' => _t(__CLASS__ . '.MANAGE_PANELS', 'Manage panels'),
+            'LabelNoPanels' => _t(__CLASS__ . '.NO_PANELS', 'No panels available.'),
             'LabelClose' => _t(__CLASS__ . '.CLOSE', 'Close'),
             'LabelSingle' => _t(__CLASS__ . '.WIDTH_SINGLE', 'Single'),
             'LabelDouble' => _t(__CLASS__ . '.WIDTH_DOUBLE', 'Double'),
             'LabelLoading' => _t(__CLASS__ . '.LOADING', 'Loading…'),
+            'LabelLoadError' => _t(__CLASS__ . '.LOAD_ERROR', 'The dashboard could not be loaded.'),
+            'LabelPanelLoadError' => _t(__CLASS__ . '.PANEL_LOAD_ERROR', 'The panel content could not be loaded.'),
             'LabelSettings' => _t(__CLASS__ . '.SETTINGS', 'Settings'),
             'LabelSave' => _t(__CLASS__ . '.SAVE', 'Save'),
-        ]);
-
-        return parent::Field($properties)->getValue();
+        ];
     }
 
     /**

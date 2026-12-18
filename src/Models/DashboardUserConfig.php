@@ -101,6 +101,30 @@ class DashboardUserConfig extends DataObject
     ];
 
     /**
+     * Returns the translated labels of all fields and relations.
+     *
+     * @param bool $includerelations
+     * @return array<string, string>
+     */
+    public function fieldLabels($includerelations = true): array
+    {
+        $labels = parent::fieldLabels($includerelations);
+        $labels['ID'] = _t('Clesson\Silverstripe\Dashboard\Common.ID', 'ID');
+        $labels['Created'] = _t('Clesson\Silverstripe\Dashboard\Common.CREATED', 'Created');
+        $labels['LastEdited'] = _t('Clesson\Silverstripe\Dashboard\Common.LAST_EDITED', 'Last edited');
+        $labels['DashboardKey'] = _t(__CLASS__ . '.DASHBOARD_KEY', 'Dashboard key');
+        $labels['PanelClass'] = _t(__CLASS__ . '.PANEL_CLASS', 'Panel class');
+        $labels['Sort'] = _t(__CLASS__ . '.SORT', 'Sort order');
+        $labels['Width'] = _t(__CLASS__ . '.WIDTH', 'Width');
+        $labels['RefreshInterval'] = _t(__CLASS__ . '.REFRESH_INTERVAL', 'Auto-refresh (seconds)');
+        $labels['Visible'] = _t(__CLASS__ . '.VISIBLE', 'Visible');
+        $labels['Settings'] = _t(__CLASS__ . '.SETTINGS', 'Settings');
+        $labels['Member'] = _t(__CLASS__ . '.MEMBER', 'Member');
+
+        return $labels;
+    }
+
+    /**
      * Only the owning member or an administrator may view this record.
      *
      * @param Member|null $member

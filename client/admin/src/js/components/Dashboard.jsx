@@ -12,8 +12,9 @@ import { useDashboardConfig } from '../hooks/useDashboardConfig';
  * @param {string} props.saveUrl - URL to POST the dashboard config
  * @param {string} props.panelsUrl - URL to GET available panels
  * @param {string} props.dashboardKey - The dashboard key identifier
+ * @param {Object} props.labels - Translated texts from DashboardField::getLabels()
  */
-export default function Dashboard({ configUrl, saveUrl, panelsUrl, dashboardKey }) {
+export default function Dashboard({ configUrl, saveUrl, panelsUrl, dashboardKey, labels }) {
   const {
     config,
     availablePanels,
@@ -94,7 +95,7 @@ export default function Dashboard({ configUrl, saveUrl, panelsUrl, dashboardKey 
   if (loading) {
     return (
       <div className="dashboard">
-        <div className="dashboard-panel__loading">Loading dashboard…</div>
+        <div className="dashboard-panel__loading">{labels.loading}</div>
       </div>
     );
   }
@@ -102,7 +103,7 @@ export default function Dashboard({ configUrl, saveUrl, panelsUrl, dashboardKey 
   if (error) {
     return (
       <div className="dashboard">
-        <div className="dashboard-panel__error">{error}</div>
+        <div className="dashboard-panel__error">{labels.loadError}</div>
       </div>
     );
   }
@@ -115,7 +116,7 @@ export default function Dashboard({ configUrl, saveUrl, panelsUrl, dashboardKey 
           className="dashboard__toolbar-btn"
           onClick={() => setSelectorOpen(true)}
         >
-          Manage panels
+          {labels.managePanels}
         </button>
       </div>
       <div className="dashboard__grid">
@@ -135,6 +136,7 @@ export default function Dashboard({ configUrl, saveUrl, panelsUrl, dashboardKey 
               width={panelConfig.width}
               refreshInterval={panelConfig.refreshInterval}
               index={index}
+              labels={labels}
               onDragStart={handleDragStart}
               onDragOver={(e) => e.preventDefault()}
               onDrop={handleDrop}
@@ -146,6 +148,7 @@ export default function Dashboard({ configUrl, saveUrl, panelsUrl, dashboardKey 
         <PanelSelector
           availablePanels={availablePanels}
           config={config || []}
+          labels={labels}
           onToggle={handleTogglePanel}
           onClose={() => setSelectorOpen(false)}
         />
